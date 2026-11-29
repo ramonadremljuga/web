@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#050505"><meta name="color-scheme" content="dark"><title>Page not found | Ramona Dremljuga</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;align-content:center;gap:24px;padding:8vw;background:radial-gradient(ellipse at 70% 60%,#24304a 0,#050505 60%);color:#eee6d8;font:17px/1.6 "Jost",system-ui,sans-serif}
+h1{margin:0;font:400 clamp(48px,9vw,120px)/1 "Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;letter-spacing:-.02em;max-width:12ch}
+p{margin:0;color:#a3abba;max-width:40ch}
+a{justify-self:start;display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#d6be94;color:#050505;text-decoration:none;font-weight:500}
+a:hover{background:#e8d6b4}a:focus-visible{outline:2px solid #d6be94;outline-offset:4px}
+</style></head><body>
+<h1>This road doesn’t go anywhere.</h1><p>The page you opened doesn’t exist. The main page has the rides, the booking steps and the request form.</p><a id="home" href="./">Go to the main page</a>
+<script>
+const link=document.getElementById('home');
+if(location.hostname.endsWith('.github.io')){const first=location.pathname.split('/').filter(Boolean)[0];
+ if(first)fetch('/'+encodeURIComponent(first)+'/index.html',{method:'HEAD'}).then(r=>{link.href=r.ok?'/'+encodeURIComponent(first)+'/':'/';}).catch(()=>{link.href='/';});else link.href='/';}else link.href='/';
+</script></body></html>
